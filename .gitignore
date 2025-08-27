@@ -1,0 +1,56 @@
+### OS / Editor ###
+.DS_Store
+Thumbs.db
+
+### Logs ###
+*.log
+logs/
+*.out
+
+### Build ###
+target/
+build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### IDE ###
+# IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+### Maven Wrapper ###
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+### Environment / Config Files ###
+# Don't commit sensitive configs (DB, API keys, secrets)
+src/main/resources/application.properties
+src/main/resources/application.yml
+src/main/resources/*.secret
+src/main/resources/*.local
+
+### Others ###
+HELP.md
